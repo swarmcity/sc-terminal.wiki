@@ -1,0 +1,1 @@
+![](https://www.draw.io/?state=%7B%22ids%22:%5B%220BxETHjleFArdbXNWTGJVYWs5N1E%22%5D,%22action%22:%22open%22,%22userId%22:%22113475239571927797591%22%7D#G0BxETHjleFArdbXNWTGJVYWs5N1E)
